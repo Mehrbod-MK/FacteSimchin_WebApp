@@ -1,11 +1,12 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mehrbod MK - FacteSimchin</title>
     <script type="importmap"></script>
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/extras.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/FacteSimchin_WebApp.styles.css" asp-append-version="true" />
 </head>
 <body>
@@ -13,7 +14,20 @@
         <source src="~/mus/main_menu.mp3" />
     </audio>
 
-    <div>
+    <div class="h-screen">
+        <section class="hidden absolute bg-gray-800 opacity-80 flex flex-col items-center justify-center content-center h-screen w-full">
+            <img src="~/img/cards/godfather.png" alt="FacteSimchin - Loading" width="300" class="dancing-img" />
+            <h1 class="text-5xl">
+                فکت سیم‌چین
+            </h1>
+            <p class="mt-6">
+                <span class="loading loading-bars loading-xl"></span>
+            </p>
+            <h2>
+                در حال بارگیری...
+            </h2>
+        </section>
+
         <main role="main">
             @RenderBody()
         </main>
