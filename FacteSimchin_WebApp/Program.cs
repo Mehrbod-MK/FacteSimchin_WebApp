@@ -27,4 +27,14 @@ app.MapControllerRoute(
 
 app.UseStaticFiles();
 
+app.UseStatusCodePages(async context =>
+{
+    var response = context.HttpContext.Response;
+
+    if (response.StatusCode == 404)
+    {
+        await response.WriteAsync("صفحه مورد نظر یافت نشد، یا هنوز توسعه داده نشده است.\nلطفاً با توسعه دهنده تماس بگیرید.");
+    }
+});
+
 app.Run();

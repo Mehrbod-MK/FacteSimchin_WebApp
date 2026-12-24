@@ -28,3 +28,8 @@
     animation: dancing 2s infinite ease-in-out;
     transform-origin: bottom center;
 }
+
+.game-background {
+    background-image: url('/img/bkg.png');
+    background-repeat: repeat;
+}

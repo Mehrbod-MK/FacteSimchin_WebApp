@@ -1,1 +1,117 @@
-﻿
+﻿@{
+    ViewData["Title"] = "Game Menu";
+}
+
+<div class="game-background min-h-screen bg-base-300 flex items-center justify-center p-6">
+    <main class="w-full max-w-5xl">
+
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <p class="text-warning text-xs mb-4">
+                خوش‌آمدید، به
+            </p>
+
+            <h1 class="text-5xl md:text-6xl font-bold">
+                فکت سیم‌چین
+            </h1>
+
+            <p class="mt-4 text-base-content/50 text-sm">
+                بازی مافیای هوشمند
+            </p>
+        </header>
+
+        <!-- Selection Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- New Game -->
+            <a asp-controller="Game"
+               asp-action="New"
+               class="group card bg-base-100 border border-base-content/10
+                hover:border-warning/60 shadow-xl
+                transition-all duration-300 hover:-translate-y-2">
+
+                <figure class="h-64 overflow-hidden relative">
+                    <img src="~/img/cards/godfather.png"
+                         alt="Start a new adventure"
+                         class="w-full h-full object-cover
+                    transition-transform duration-700
+                    group-hover:scale-110" />
+
+                    <div class="absolute inset-0 bg-gradient-to-t
+                        from-base-100 via-transparent to-transparent">
+                    </div>
+                </figure>
+
+                <div class="card-body text-center items-center">
+                    <div class="text-warning text-3xl mb-2">✦</div>
+
+                    <h2 class="card-title text-2xl">
+                        شروع بازی جدید
+                    </h2>
+
+                    <p class="text-base-content/50 text-sm mt-2">
+                        شروع بازی از ابتدا. راوی یا گاد، وظیفه آغاز بازی جدید را دارد.
+                    </p>
+
+                    <div class="mt-6">
+                        <span class="btn btn-outline btn-warning
+                            group-hover:btn-warning
+                            transition-all px-10">
+                            شروع ماجرای جدید
+                            <span class="ml-2">→</span>
+                        </span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Load Game -->
+            <a asp-controller="Game"
+               asp-action="Load"
+               class="group card bg-base-100 border border-base-content/10
+                hover:border-warning/60 shadow-xl
+                transition-all duration-300 hover:-translate-y-2">
+
+                <figure class="h-64 overflow-hidden relative">
+                    <img src="~/img/cards/loading.png"
+                         alt="Load a previous adventure"
+                         class="w-full h-full object-cover
+                    transition-transform duration-700
+                    group-hover:scale-110" />
+
+                    <div class="absolute inset-0 bg-gradient-to-t
+                        from-base-100 via-transparent to-transparent">
+                    </div>
+                </figure>
+
+                <div class="card-body text-center items-center">
+                    <div class="text-warning text-3xl mb-2">⟲</div>
+
+                    <h2 class="card-title text-2xl">
+                        ورود به بازی قبلی
+                    </h2>
+
+                    <p class="text-base-content/50 text-sm mt-2">
+                        ادامه بازی قبلی، با استفاده از شناسه بازی.
+                    </p>
+
+                    <div class="mt-6">
+                        <span class="btn btn-outline btn-warning
+                            group-hover:btn-warning
+                            transition-all px-10">
+                            ادامه ماجرای قبلی
+                            <span class="ml-2">→</span>
+                        </span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 text-base-content/30
+            text-xs tracking-[0.3em] uppercase">
+            Choose your destiny
+        </footer>
+
+    </main>
+</div>

@@ -14,8 +14,8 @@
         <source src="~/mus/main_menu.mp3" />
     </audio>
 
-    <div class="h-screen">
-        <section class="hidden absolute bg-gray-800 opacity-80 flex flex-col items-center justify-center content-center h-screen w-full">
+    <div id="MAIN_BODY" class="h-screen">
+        <section id="GAME_LOADING" class="hidden absolute bg-gray-800 opacity-80 flex flex-col items-center justify-center content-center h-screen w-full">
             <img src="~/img/cards/godfather.png" alt="FacteSimchin - Loading" width="300" class="dancing-img" />
             <h1 class="text-5xl">
                 فکت سیم‌چین
@@ -28,7 +28,19 @@
             </h2>
         </section>
 
-        <main role="main">
+        <dialog id="GAME_ERROR_MODAL" class="modal">
+            <div class="modal-box bg-error/50">
+                <h3 class="text-lg font-bold">❌ خطا (<span id="GAME_ERROR_HTTP_CODE"></span>)</h3>
+                <p id="GAME_ERROR_MODAL_TEXT" class="py-4">خطایی ناشناخته در بازی به وقوع پیوست.</p>
+                <div class="modal-action">
+                    <form method="dialog">
+                        <button class="btn">باشد</button>
+                    </form>
+                </div>
+            </div>
+        </dialog>
+
+        <main id="GAME_VIEW"role="main">
             @RenderBody()
         </main>
     </div>
